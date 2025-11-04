@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon"  href="images/favicon.ico">
+    <title>THE VUE</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <!-- datetime picker -->
+    <link rel="stylesheet" href="css/bootstrap-datetimepicker.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- header start -->
+    <header>
+        <div class="header-top">
+            <div class="container"><a class="navbar-brand" href="index.html"><img src="images/logo.png" alt=""></a></div>
+        </div>
+        <nav class="navbar navbar-light navbar-expand-md">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <i class="fa fa-bars" aria-hidden="true"></i> </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="floor-plans.html">Floor Plans</a></li>
+                        <li class="nav-item"><a class="nav-link" href="amenities.html">Amenities</a></li>
+                        <li class="nav-item"><a class="nav-link" href="neighborhood.html">Neighborhood</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item active applay-now"><a class="nav-link" href="apply-now.html">Apply Now</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- header end -->
+    <!-- apply now page start -->
+    <section class="apply-now">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="posh-title">live at the vue</div>
+                    <div class="posh-title-text">Move in with character at The Vue on the Riverfront this holiday season <br> with rooms starting at $280.</div>
+                    <div class="apply-now-form">
+                        <div class="anf-col">
+                            <div class="anf-row">
+                                <div class="form-group">
+                                    <label>first name*</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                            </div>
+                            <div class="anf-row">
+                                <div class="form-group">
+                                    <label>last name*</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="anf-col">
+                            <div class="anf-row">
+                                <div class="form-group">
+                                    <label>move-in date*</label>
+                                    <input type="text" class="form-control" id='datetimepicker'>
+                                </div>
+                            </div>
+                            <div class="anf-row">
+                                <div class="form-group">
+                                    <label>lease term*</label>
+                                    <input type="text" class="form-control">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="anf-col">
+                                <div class="form-group">
+                                    <label>floor plan* <a href="javascript:void(0)" class="see-floor">see floorplans</a href="#"></label>
+                                    <select class="custom-select form-control">
+                                      <option selected>the david (1 bedroom, 2 bathrooms) - $950 </option>
+                                      <option selected>the grady (1 bedroom, 1 bathrooms) - $250 </option>
+                                      <option selected>the bently (2 bedroom, 1 bathrooms) - $900 </option>
+                                      <option selected>the wyatt (2 bedroom, 2 bathrooms) - $850 </option>
+                                    </select>
+                                </div>
+                        </div>
+                        <div class="additional-servi">
+                            <label>additional services/ fees</label>
+                            <span>security deposit - $250</span>
+                            <span>building and facility - $10</span>
+                        </div>
+                        <div class="estimated-total">estimated total<span> - $ 1,210</span></div>
+                        <div class="anf-col"><button type="submit" class="btn">continue</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- apply now page end -->
+    
+    <!-- footer start -->
+    <footer>
+        <div class="container">
+            <div class="foo-inner">
+                <div class="foo-logo"><img src="images/foo-logo.png" alt=""></div>
+                <div class="address">
+                    <ul>
+                        <li>501.723.0850</li>
+                        <li>north little rock, ar 72114</li>
+                    </ul>
+                    <div class="copyrigh">© 2020 the vue.</div>
+                </div>
+                <ul class="foo-social">
+                    <li><a href="javascript:void(0)"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="javascript:void(0)"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                    <li><a href="javascript:void(0)"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/popper.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/moment.js"></script>
+    <!-- datetime picker -->
+    <script type="text/javascript" src="js/bootstrap-datetimepicker.min.js"></script>
+
+
+    <!-- datetime picker -->
+    <script type="text/javascript">
+    $(function() {
+        $('#datetimepicker').datetimepicker({
+            format: 'MM/DD/YYYY',
+            // debug: true
+        });
+    });
+    </script>
+</body>
+
+</html>

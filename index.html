@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon"  href="images/favicon.ico">
+    <title>THE VUE</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <!-- datetime picker -->
+    <link rel="stylesheet" href="css/bootstrap-datetimepicker.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- header start -->
+    <header>
+        <div class="header-top">
+            <div class="container"><a class="navbar-brand" href="index.html"><img src="images/logo.png" alt=""></a></div>
+        </div>
+        <nav class="navbar navbar-light navbar-expand-md">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <i class="fa fa-bars" aria-hidden="true"></i> </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="floor-plans.html">Floor Plans</a></li>
+                        <li class="nav-item"><a class="nav-link" href="amenities.html">Amenities</a></li>
+                        <li class="nav-item"><a class="nav-link" href="neighborhood.html">Neighborhood</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item applay-now"><a class="nav-link" href="apply-now.html">Apply Now</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- header end -->
+    <!-- Banner start -->
+    <section class="home-banner">
+        <div class="carousel slide" data-ride="carousel" data-interval="3000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/banner-1.jpg" alt="">
+                    <div class="carousel-caption">
+                        <div class="container">
+                            <div class="banner-content">
+                                <div class="banner-title">downtown culture resort style living</div>
+                                <div class="banner-btn"><a href="javascript:void(0)">schedule a tour</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/banner-2.jpg" alt="">
+                    <div class="carousel-caption">
+                        <div class="container">
+                            <div class="banner-content">
+                                <div class="banner-title">downtown culture resort style living</div>
+                                <div class="banner-btn"><a href="javascript:void(0)">schedule a tour</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Banner end -->
+    <section class="luxe-life">
+        <div class="luxe-life-bg"><img src="images/luxe-life-bg.png" alt=""></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12">
+                    <!-- space form start -->
+                    <div class="space-form">
+                        <div class="form-group">
+                            <label>floor</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label>bedrooms</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label>bathrooms</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="form-group move-date">
+                            <label>move in date</label>
+                            <input type="text" class="form-control" id='datetimepicker'>
+                        </div>
+                        <div class="sf-btn"><button type="submit" class="btn">find your space</button></div>
+                    </div>
+                    <!-- space form start -->
+                </div>
+                <!-- luxe life title start-->
+                <div class="col-sm-12">
+                    <div class="luxe-life-title">live the luxe life <span>Welcome to The Vue, the first luxury apartment complex located next to <br>the Little Rock Arkansas Riverfront.</span></div>
+                </div>
+                <!-- luxe life title end-->
+            </div>
+        </div>
+        <!-- home gallery start -->
+        <div class="home-gallery">
+            <div class="hg-col">
+                <div class="hg-img"><img src="images/home-gallery-1.jpg" alt=""></div>
+                <div class="hg-img"><img src="images/home-gallery-2.jpg" alt=""></div>
+            </div>
+            <div class="hg-col hg-col-mid">
+                <div class="hg-img"><img src="images/home-gallery-3.jpg" alt=""></div>
+                <div class="hg-img"><img src="images/home-gallery-4.jpg" alt=""></div>
+            </div>
+            <div class="hg-col hg-col-last">
+                <div class="hg-img">
+                    <div class="hg-title"><span>world-class amenities</span>resort style</div>
+                    <img src="images/home-gallery-5.jpg" alt="">
+                    <div class="hg-btn"><a href="javascript:void(0)">browse amenities</a></div>
+                </div>
+            </div>
+        </div>
+        <!-- home gallery start -->
+    </section>
+    <!-- Discover Your vue start -->
+    <section class="home-discover">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="home-discover-tile"><span>floor plans</span> discover your vue</div>
+                    <div id="discover-slider" class="carousel slide" data-ride="carousel" data-interval="3000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/discover-1.jpg" alt="">
+                                <div class="carousel-caption">
+                                    <div class="hd-slider-title">one bedroom</div>
+                                    <div class="hd-slider-text">The Liza is one of our more spacious suites – 3 bedrooms and two baths.</div>
+                                </div>
+                                <div class="hd-floorPlan"><a href="javascript:void(0)">view floor plans</a></div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/discover-1.jpg" alt="">
+                                <div class="carousel-caption">
+                                    <div class="hd-slider-title">Two bedroom</div>
+                                    <div class="hd-slider-text">The Liza is one of our more spacious suites – 4 bedrooms and two baths.</div>
+                                </div>
+                                <div class="hd-floorPlan"><a href="javascript:void(0)">view floor plans</a></div>
+                            </div>
+                            
+                        </div>
+                        <div class="slider-arrow">
+                        <a class="carousel-control-prev" href="#discover-slider" data-slide="prev">
+                            <i class="fa fa-angle-left" aria-hidden="true"></i>
+
+                        </a>
+                        <a class="carousel-control-next" href="#discover-slider" data-slide="next">
+                            <i class="fa fa-angle-right" aria-hidden="true"></i>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Discover Your vue end -->
+    
+    <!-- stroll video start -->
+    <section class="stroll-video">
+        <div class="luxe-life-bg"><img src="images/stroll-video-bg.png" alt=""></div>
+        <!-- stroll start -->
+        <div class="stroll">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <div class="stroll-img"><img src="images/stroll-img.jpg" alt=""></div>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center">
+                        <div class="stroll-content">
+                            <div class="stroll-title"><span>neighborhood</span> stroll downtown</div>
+                            <p class="stroll-text">Luxury means minutes from great food, drinks, live music, and more. We’re in the heart of Downtown, where everything is just a stroll away.</p>
+                            <div class="stroll-btn"><a href="javascript:void(0)">explore the area</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- video start -->
+        <div class="home-video">
+            <div class="hm-title"><a href="javascript:void(0)">#vivalavue</a></div>
+            <div class="video">
+                <div class="embed-responsive embed-responsive-16by9">
+                  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/dNFn6g4RLLk" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- stroll video end -->
+
+    <!-- footer start -->
+    <footer>
+        <div class="container">
+            <div class="foo-inner">
+                <div class="foo-logo"><img src="images/foo-logo.png" alt=""></div>
+                <div class="address">
+                    <ul>
+                        <li>501.723.0850</li>
+                        <li>north little rock, ar 72114</li>
+                    </ul>
+                    <div class="copyrigh">© 2020 the vue.</div>
+                </div>
+                <ul class="foo-social">
+                    <li><a href="javascript:void(0)"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="javascript:void(0)"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                    <li><a href="javascript:void(0)"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+
+
+
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/popper.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/moment.js"></script>
+    <!-- datetime picker -->
+    <script type="text/javascript" src="js/bootstrap-datetimepicker.min.js"></script>
+    <!-- datetime picker -->
+    <script type="text/javascript">
+    $(function() {
+        $('#datetimepicker').datetimepicker({
+            format: 'MM/DD/YYYY',
+            // debug: true
+        });
+    });
+    </script>
+
+    <script>
+$(document).ready(function(){
+  $(".home-video").mouseenter(function(){
+    $("iframe")[0].src += "?autoplay=1";
+    $(".home-video .video").css("opacity", "1");
+  });
+  $(".home-video").mouseleave(function(){
+    $(".home-video .video").css("opacity", "0");
+  });
+});
+</script>
+</body>
+
+</html>
